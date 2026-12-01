@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://gitlab.com/zairakai/dependency-policy/-/raw/main/assets/banner.png" alt="Dependency policy: packages the automatic updates must not update yet, and why" width="720">
+</p>
+
 # Dependency policy
 
 The packages that the automatic dependency updates of the zairakai group must not update yet, and why.
